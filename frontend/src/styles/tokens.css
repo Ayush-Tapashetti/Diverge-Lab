@@ -1,0 +1,15 @@
+@theme {
+  --color-ink: #070a12;
+  --color-panel: #0e1422;
+  --color-line: #222d45;
+  --color-text: #eef3ff;
+  --color-muted: #9aa8c4;
+  --color-step: #22d3ee;
+  --color-ok: #34d399;
+  --color-warn: #fbbf24;
+  --color-bad: #fb7185;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, 'JetBrains Mono', 'Cascadia Code', Menlo, Consolas, monospace;
+  --radius-panel: 1rem;
+  --ease-out-strong: cubic-bezier(0.23, 1, 0.32, 1);
+}
